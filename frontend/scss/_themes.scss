@@ -1,0 +1,315 @@
+body {
+    &.tema-padrao {
+        color-scheme: dark;
+        --gs-bg: #14181c;
+        --gs-bg-secundario: #1b2128;
+        --gs-bg-gradiente: linear-gradient(180deg, #1f2730 0%, #14181c 420px);
+        --gs-card: #1c2229;
+        --gs-card-hover: #242c36;
+        --gs-borda: #2c3440;
+        --gs-primaria: #00e054;
+        --gs-primaria-hover: #00c449;
+        --gs-destaque: #40bcf4;
+        --gs-estrela: #00e054;
+        --gs-texto-botao-primario: #08170e;
+        --gs-texto-sucesso: #08170e;
+        --gs-header-bg: #14181c;
+        --gs-header-texto: #ffffff;
+        --gs-header-suave: #99aabb;
+        --gs-header-borda: #2c3440;
+        --gs-header-logo-accent: #00e054;
+        --gs-texto: #eef3f8;
+        --gs-texto-suave: #99aabb;
+        --gs-texto-fraco: #667788;
+        --gs-fonte: 'Inter', system-ui, sans-serif;
+        --gs-fonte-titulo: 'Inter', system-ui, sans-serif;
+    }
+
+    &.tema-ps2 {
+        color-scheme: dark;
+        --gs-bg: #01040d;
+        --gs-bg-secundario: #051029;
+        --gs-bg-gradiente:
+            radial-gradient(ellipse at 25% 15%, rgba(0, 120, 255, 0.28) 0%, transparent 55%),
+            radial-gradient(ellipse at 80% 30%, rgba(56, 189, 248, 0.16) 0%, transparent 45%),
+            linear-gradient(180deg, #030a1c 0%, #01040d 100%);
+        --gs-card: #071434;
+        --gs-card-hover: #0c2252;
+        --gs-borda: #1d4ed8;
+        --gs-primaria: #0ea5e9;
+        --gs-primaria-hover: #0284c7;
+        --gs-destaque: #67e8f9;
+        --gs-estrela: #38bdf8;
+        --gs-texto-botao-primario: #020817;
+        --gs-texto-sucesso: #022c22;
+        --gs-header-bg: rgba(2, 8, 26, 0.96);
+        --gs-header-texto: #e0f2fe;
+        --gs-header-suave: #7dd3fc;
+        --gs-header-borda: #0ea5e9;
+        --gs-header-logo-accent: #38bdf8;
+        --gs-texto: #e0f2fe;
+        --gs-texto-suave: #93c5fd;
+        --gs-texto-fraco: #60a5fa;
+        --gs-sucesso: #34d399;
+        --gs-sucesso-bg: rgba(52, 211, 153, 0.15);
+        --gs-status-quero-jogar: #f472b6;
+        --gs-texto-status-quero-jogar: #2b0718;
+        --gs-status-jogando: #38bdf8;
+        --gs-texto-status-jogando: #021426;
+        --gs-status-concluido: #34d399;
+        --gs-texto-status-concluido: #022c22;
+        --gs-status-abandonado: #f87171;
+        --gs-texto-status-abandonado: #2b0606;
+        --gs-raio: 4px;
+        --gs-raio-grande: 8px;
+        --gs-sombra: 0 0 22px rgba(14, 165, 233, 0.22);
+        --gs-sombra-card: 0 0 30px rgba(56, 189, 248, 0.34);
+        --gs-fonte: 'Rajdhani', system-ui, sans-serif;
+        --gs-fonte-titulo: 'Orbitron', 'Rajdhani', sans-serif;
+
+        .cabecalho {
+            backdrop-filter: blur(10px);
+            border-bottom: 2px solid #0ea5e9;
+            box-shadow: 0 4px 28px rgba(14, 165, 233, 0.3);
+        }
+    }
+
+    &.tema-gameboy {
+        color-scheme: light;
+        --gs-bg: #8bac0f;
+        --gs-bg-secundario: #a7c91f;
+        --gs-bg-gradiente:
+            linear-gradient(rgba(15, 56, 15, 0.08) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(15, 56, 15, 0.08) 1px, transparent 1px);
+        --gs-bg-size: 6px 6px;
+        --gs-card: #9bbc0f;
+        --gs-card-hover: #aed01e;
+        --gs-borda: #0f380f;
+        --gs-primaria: #8b1d41;
+        --gs-primaria-hover: #6e1532;
+        --gs-destaque: #0f380f;
+        --gs-estrela: #0f380f;
+        --gs-texto-botao-primario: #f4fce3;
+        --gs-texto-sucesso: #f4fce3;
+        --gs-header-bg: #cbc7bc;
+        --gs-header-texto: #1e2348;
+        --gs-header-suave: #2d3268;
+        --gs-header-borda: #8b1d41;
+        --gs-header-logo-accent: #8b1d41;
+        --gs-texto: #0f380f;
+        --gs-texto-suave: #214a21;
+        --gs-texto-fraco: #306230;
+        --gs-sucesso: #0f380f;
+        --gs-sucesso-bg: #8bac0f;
+        --gs-perigo: #8b1d41;
+        --gs-perigo-bg: rgba(139, 29, 65, 0.16);
+        --gs-status-quero-jogar: #306230;
+        --gs-texto-status-quero-jogar: #f4fce3;
+        --gs-status-jogando: #0f380f;
+        --gs-texto-status-jogando: #f4fce3;
+        --gs-status-concluido: #1e4d1e;
+        --gs-texto-status-concluido: #f4fce3;
+        --gs-status-abandonado: #8b1d41;
+        --gs-texto-status-abandonado: #f4fce3;
+        --gs-raio: 2px;
+        --gs-raio-grande: 3px;
+        --gs-borda-largura: 3px;
+        --gs-sombra: 4px 4px 0 #0f380f;
+        --gs-sombra-card: 5px 5px 0 #0f380f;
+        --gs-fonte: 'VT323', 'Courier New', monospace;
+        --gs-fonte-titulo: 'Press Start 2P', 'Courier New', monospace;
+
+        font-size: 1.06rem;
+
+        .cabecalho {
+            border-bottom: 4px solid #8b1d41;
+            box-shadow: inset 0 -3px 0 #2d3268;
+
+            .badge_console_led {
+                display: inline-flex;
+            }
+        }
+
+        h1,
+        h2,
+        .titulo span,
+        .logotipo a {
+            font-size: 0.9rem;
+            letter-spacing: 0.02em;
+
+            .marca_texto span {
+                text-shadow: none;
+            }
+        }
+
+        .poster_capa,
+        .caixa,
+        .perfil_banner,
+        .jogo_hero_card,
+        .barra_filtros,
+        .painel_online,
+        .review_card,
+        .gaveta_tema,
+        .gaveta_perfil,
+        .gaveta_notificacoes,
+        .botao:not(.poster_overlay .botao) {
+            box-shadow: 4px 4px 0 #0f380f;
+        }
+
+        .poster_overlay .botao {
+            box-shadow: none;
+        }
+    }
+
+    &.tema-nintendo {
+        color-scheme: light;
+        --gs-bg: #dcdcdc;
+        --gs-bg-secundario: #efefef;
+        --gs-bg-gradiente: linear-gradient(180deg, #e5e5e5 0%, #cfcfcf 100%);
+        --gs-card: #ffffff;
+        --gs-card-hover: #fafafa;
+        --gs-borda: #181818;
+        --gs-primaria: #e60012;
+        --gs-primaria-hover: #bf000f;
+        --gs-destaque: #c4000f;
+        --gs-estrela: #eab308;
+        --gs-texto-botao-primario: #ffffff;
+        --gs-texto-sucesso: #ffffff;
+        --gs-header-bg: #222222;
+        --gs-header-texto: #f5f5f5;
+        --gs-header-suave: #d4d4d4;
+        --gs-header-borda: #e60012;
+        --gs-header-logo-accent: #ff2e3f;
+        --gs-texto: #171717;
+        --gs-texto-suave: #404040;
+        --gs-texto-fraco: #525252;
+        --gs-sucesso: #15803d;
+        --gs-sucesso-bg: #dcfce7;
+        --gs-perigo: #dc2626;
+        --gs-perigo-bg: #fee2e2;
+        --gs-status-quero-jogar: #eab308;
+        --gs-texto-status-quero-jogar: #111827;
+        --gs-status-jogando: #2563eb;
+        --gs-texto-status-jogando: #ffffff;
+        --gs-status-concluido: #16a34a;
+        --gs-texto-status-concluido: #ffffff;
+        --gs-status-abandonado: #e60012;
+        --gs-texto-status-abandonado: #ffffff;
+        --gs-raio: 3px;
+        --gs-raio-grande: 4px;
+        --gs-borda-largura: 2px;
+        --gs-sombra: 4px 4px 0 #181818;
+        --gs-sombra-card: 5px 5px 0 #e60012;
+        --gs-fonte: 'Inter', system-ui, sans-serif;
+        --gs-fonte-titulo: 'Press Start 2P', 'Inter', monospace;
+
+        .cabecalho {
+            border-bottom: 5px solid #e60012;
+            box-shadow: inset 0 4px 0 #9ca3af;
+        }
+
+        h1,
+        .titulo span {
+            font-size: 0.95rem;
+            line-height: 1.45;
+        }
+    }
+
+    &.tema-snes {
+        color-scheme: light;
+        --gs-bg: #d4d1dc;
+        --gs-bg-secundario: #e6e3ef;
+        --gs-bg-gradiente: linear-gradient(135deg, #e0dde8 0%, #c8c3d6 100%);
+        --gs-card: #f6f5fa;
+        --gs-card-hover: #ffffff;
+        --gs-borda: #8a81a6;
+        --gs-primaria: #524392;
+        --gs-primaria-hover: #413478;
+        --gs-destaque: #524392;
+        --gs-estrela: #524392;
+        --gs-texto-botao-primario: #ffffff;
+        --gs-texto-sucesso: #ffffff;
+        --gs-header-bg: #3e326e;
+        --gs-header-texto: #f5f3ff;
+        --gs-header-suave: #ddd6fe;
+        --gs-header-borda: #8b7fd4;
+        --gs-header-logo-accent: #e9d5ff;
+        --gs-texto: #1e1930;
+        --gs-texto-suave: #4c436b;
+        --gs-texto-fraco: #6c628c;
+        --gs-sucesso: #16a34a;
+        --gs-sucesso-bg: #dcfce7;
+        --gs-perigo: #dc2626;
+        --gs-perigo-bg: #fee2e2;
+        --gs-status-quero-jogar: #eab308;
+        --gs-texto-status-quero-jogar: #111827;
+        --gs-status-jogando: #2563eb;
+        --gs-texto-status-jogando: #ffffff;
+        --gs-status-concluido: #16a34a;
+        --gs-texto-status-concluido: #ffffff;
+        --gs-status-abandonado: #dc2626;
+        --gs-texto-status-abandonado: #ffffff;
+        --gs-raio: 10px;
+        --gs-raio-grande: 16px;
+        --gs-borda-largura: 2px;
+        --gs-sombra: 0 6px 18px rgba(62, 50, 110, 0.14);
+        --gs-sombra-card: 0 12px 26px rgba(62, 50, 110, 0.22);
+        --gs-fonte: 'Nunito', system-ui, sans-serif;
+        --gs-fonte-titulo: 'Nunito', system-ui, sans-serif;
+
+        .cabecalho {
+            border-bottom: 4px solid #a78bfa;
+        }
+    }
+
+    &.tema-megadrive {
+        color-scheme: dark;
+        --gs-bg: #07080c;
+        --gs-bg-secundario: #10131c;
+        --gs-bg-gradiente:
+            linear-gradient(rgba(37, 99, 235, 0.1) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(37, 99, 235, 0.1) 1px, transparent 1px);
+        --gs-bg-size: 38px 38px;
+        --gs-card: #121620;
+        --gs-card-hover: #192030;
+        --gs-borda: #334155;
+        --gs-primaria: #1d4ed8;
+        --gs-primaria-hover: #1e40af;
+        --gs-destaque: #f59e0b;
+        --gs-estrela: #f59e0b;
+        --gs-texto-botao-primario: #ffffff;
+        --gs-texto-sucesso: #06281e;
+        --gs-header-bg: #08090e;
+        --gs-header-texto: #f8fafc;
+        --gs-header-suave: #cbd5e1;
+        --gs-header-borda: #e11d48;
+        --gs-header-logo-accent: #60a5fa;
+        --gs-texto: #f3f4f6;
+        --gs-texto-suave: #cbd5e1;
+        --gs-texto-fraco: #94a3b8;
+        --gs-sucesso: #10b981;
+        --gs-sucesso-bg: rgba(16, 185, 129, 0.15);
+        --gs-perigo: #e11d48;
+        --gs-perigo-bg: rgba(225, 29, 72, 0.16);
+        --gs-status-quero-jogar: #f59e0b;
+        --gs-texto-status-quero-jogar: #111827;
+        --gs-status-jogando: #3b82f6;
+        --gs-texto-status-jogando: #ffffff;
+        --gs-status-concluido: #10b981;
+        --gs-texto-status-concluido: #06281e;
+        --gs-status-abandonado: #e11d48;
+        --gs-texto-status-abandonado: #ffffff;
+        --gs-raio: 4px;
+        --gs-raio-grande: 8px;
+        --gs-borda-largura: 1px;
+        --gs-sombra: 0 6px 22px rgba(29, 78, 216, 0.18);
+        --gs-sombra-card: 0 10px 28px rgba(225, 29, 72, 0.25);
+        --gs-fonte: 'Rajdhani', system-ui, sans-serif;
+        --gs-fonte-titulo: 'Orbitron', 'Rajdhani', sans-serif;
+
+        .cabecalho {
+            border-bottom: 3px solid #e11d48;
+            box-shadow: 0 4px 20px rgba(225, 29, 72, 0.28);
+        }
+    }
+}

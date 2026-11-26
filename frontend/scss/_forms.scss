@@ -1,0 +1,103 @@
+@use 'mixins' as *;
+
+.formulario_grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+
+    @include media-celular {
+        grid-template-columns: 1fr;
+    }
+
+    .coluna_cheia {
+        grid-column: 1 / -1;
+    }
+}
+
+.campo_grupo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+
+    label {
+        font-size: 0.86rem;
+        font-weight: 700;
+        color: var(--gs-texto);
+    }
+
+    input,
+    select,
+    textarea {
+        width: 100%;
+        padding: 10px 12px;
+        border-radius: var(--gs-raio);
+        border: var(--gs-borda-largura) solid var(--gs-borda);
+        background-color: var(--gs-bg-secundario);
+        color: var(--gs-texto);
+        font-family: var(--gs-fonte);
+        font-size: 0.94rem;
+        @include transicao(0.2s);
+
+        &:focus {
+            outline: none;
+            border-color: var(--gs-primaria);
+        }
+    }
+
+    textarea {
+        resize: vertical;
+        min-height: 92px;
+    }
+
+    .texto_ajuda {
+        font-size: 0.78rem;
+        color: var(--gs-texto-suave);
+    }
+}
+
+.preview_capa_box {
+    margin-top: 8px;
+    max-width: 170px;
+    aspect-ratio: 2 / 3;
+    border-radius: var(--gs-raio);
+    overflow: hidden;
+    border: var(--gs-borda-largura) solid var(--gs-borda);
+    background-color: var(--gs-bg-secundario);
+
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+}
+
+.acoes_formulario {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.seletor_estrelas_form {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 6px;
+
+    .estrela_btn {
+        background: transparent;
+        border: none;
+        font-size: 1.55rem;
+        cursor: pointer;
+        color: var(--gs-borda);
+        padding: 0 2px;
+        line-height: 1;
+        @include transicao(0.15s);
+
+        &.ativa,
+        &:hover {
+            color: var(--gs-estrela);
+            transform: scale(1.12);
+        }
+    }
+}

@@ -1,0 +1,41 @@
+@use 'variables' as *;
+
+@mixin transicao($tempo: 0.22s) {
+    transition: all $tempo ease;
+}
+
+@mixin flex-centro {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@mixin card-superficie {
+    background-color: var(--gs-card);
+    border: var(--gs-borda-largura) solid var(--gs-borda);
+    border-radius: var(--gs-raio-grande);
+    box-shadow: var(--gs-sombra);
+}
+
+@mixin botao-variante($cor-bg, $cor-texto: #ffffff, $cor-borda: transparent) {
+    background-color: $cor-bg;
+    color: $cor-texto;
+    border: var(--gs-borda-largura) solid $cor-borda;
+
+    &:hover {
+        filter: brightness(1.08);
+        transform: translateY(-1px);
+    }
+}
+
+@mixin media-tablet {
+    @media (max-width: $bp-tablet) {
+        @content;
+    }
+}
+
+@mixin media-celular {
+    @media (max-width: $bp-celular) {
+        @content;
+    }
+}

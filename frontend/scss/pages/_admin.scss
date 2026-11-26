@@ -1,0 +1,350 @@
+@use '../mixins' as *;
+
+.hero_publico {
+    @include card-superficie;
+    padding: 36px 32px;
+    margin-bottom: 26px;
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 28px;
+    align-items: center;
+    background: linear-gradient(135deg, var(--gs-card) 0%, var(--gs-bg-secundario) 100%);
+
+    @include media-tablet {
+        grid-template-columns: 1fr;
+        padding: 24px 18px;
+    }
+
+    .logo_hero_publico {
+        grid-column: 1 / -1;
+        justify-self: center;
+        max-width: 280px;
+        width: 100%;
+        height: auto;
+        margin: 0 auto 4px;
+        background: transparent;
+        object-fit: contain;
+    }
+
+    h1 {
+        font-size: 2rem;
+        font-weight: 800;
+        margin-bottom: 12px;
+        line-height: 1.2;
+
+        span {
+            color: var(--gs-primaria);
+        }
+    }
+
+    .hero_sub {
+        color: var(--gs-texto-suave);
+        font-size: 1rem;
+        margin-bottom: 20px;
+        max-width: 580px;
+    }
+
+    .hero_acoes {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .hero_metricas {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+
+        .metrica_box {
+            background-color: var(--gs-bg-secundario);
+            border: var(--gs-borda-largura) solid var(--gs-borda);
+            border-radius: var(--gs-raio);
+            padding: 14px;
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+
+            strong {
+                font-size: 1.55rem;
+                font-weight: 800;
+                color: var(--gs-primaria);
+            }
+
+            span {
+                font-size: 0.78rem;
+                font-weight: 700;
+                text-transform: uppercase;
+                letter-spacing: 0.05em;
+                color: var(--gs-texto-suave);
+            }
+        }
+    }
+}
+
+.grade_recursos_publico {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 14px;
+    margin-top: 28px;
+
+    .recurso_item {
+        @include card-superficie;
+        padding: 18px;
+
+        .recurso_icone {
+            font-size: 1.6rem;
+            margin-bottom: 8px;
+        }
+
+        h3 {
+            font-size: 1rem;
+            font-weight: 800;
+            margin-bottom: 5px;
+        }
+
+        p {
+            font-size: 0.86rem;
+            color: var(--gs-texto-suave);
+        }
+    }
+}
+
+.badge_report {
+    display: inline-flex;
+    align-items: center;
+    padding: 3px 9px;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.badge_report_pendente {
+    background-color: rgba(245, 158, 11, 0.2);
+    color: var(--gs-aviso);
+    border: 1px solid var(--gs-aviso);
+}
+
+.badge_report_analise {
+    background-color: rgba(64, 188, 244, 0.2);
+    color: var(--gs-info);
+    border: 1px solid var(--gs-info);
+}
+
+.badge_report_resolvido {
+    background-color: var(--gs-sucesso-bg);
+    color: var(--gs-sucesso);
+    border: 1px solid var(--gs-sucesso);
+}
+
+.badge_report_rejeitado {
+    background-color: var(--gs-perigo-bg);
+    color: var(--gs-perigo);
+    border: 1px solid var(--gs-perigo);
+}
+
+.lista_reports_admin {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.report_admin_card {
+    @include card-superficie;
+    padding: 18px;
+    display: grid;
+    grid-template-columns: 1.35fr 1fr;
+    gap: 20px;
+
+    @include media-tablet {
+        grid-template-columns: 1fr;
+    }
+
+    .report_topo {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 10px;
+    }
+
+    .report_tipo_pill {
+        padding: 3px 8px;
+        border-radius: var(--gs-raio);
+        background-color: var(--gs-bg-secundario);
+        border: 1px solid var(--gs-borda);
+        font-size: 0.74rem;
+        font-weight: 800;
+        color: var(--gs-destaque);
+        text-transform: uppercase;
+    }
+
+    .report_review_alvo {
+        margin-top: 12px;
+        padding: 12px;
+        border-radius: var(--gs-raio);
+        background-color: var(--gs-bg-secundario);
+        border-left: 4px solid var(--gs-perigo);
+        font-size: 0.86rem;
+
+        strong {
+            display: block;
+            margin-bottom: 4px;
+            color: var(--gs-texto);
+        }
+
+        p {
+            color: var(--gs-texto-suave);
+        }
+    }
+
+    .report_moderacao_form {
+        background-color: var(--gs-bg-secundario);
+        border: var(--gs-borda-largura) solid var(--gs-borda);
+        border-radius: var(--gs-raio);
+        padding: 14px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+
+        .chk_linha {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.84rem;
+            font-weight: 700;
+            color: var(--gs-perigo);
+            cursor: pointer;
+
+            input {
+                width: auto;
+            }
+        }
+    }
+}
+
+.review_acoes_direita {
+    margin-left: auto;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.btn_reacao_review {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    background: transparent;
+    border: 1px solid var(--gs-borda);
+    border-radius: var(--gs-raio);
+    color: var(--gs-texto-suave);
+    font-family: var(--gs-fonte);
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 3px 8px;
+    cursor: pointer;
+    text-decoration: none;
+    @include transicao(0.18s);
+
+    &.btn_curtir:hover,
+    &.btn_curtir.ativo {
+        border-color: var(--gs-sucesso);
+        color: var(--gs-sucesso);
+        background-color: var(--gs-sucesso-bg);
+    }
+
+    &.btn_descurtir:hover,
+    &.btn_descurtir.ativo {
+        border-color: var(--gs-perigo);
+        color: var(--gs-perigo);
+        background-color: var(--gs-perigo-bg);
+    }
+}
+
+.btn_reportar_review {
+    background: transparent;
+    border: 1px solid var(--gs-borda);
+    border-radius: var(--gs-raio);
+    color: var(--gs-texto-suave);
+    font-family: var(--gs-fonte);
+    font-size: 0.74rem;
+    font-weight: 700;
+    padding: 3px 8px;
+    cursor: pointer;
+    @include transicao(0.18s);
+
+    &:hover {
+        border-color: var(--gs-perigo);
+        color: var(--gs-perigo);
+    }
+}
+
+.form_remover_review_admin {
+    display: inline-flex;
+    margin: 0;
+}
+
+.btn_remover_review_admin {
+    background-color: var(--gs-perigo-bg);
+    border: 1px solid var(--gs-perigo);
+    border-radius: var(--gs-raio);
+    color: var(--gs-perigo);
+    font-family: var(--gs-fonte);
+    font-size: 0.74rem;
+    font-weight: 700;
+    padding: 3px 8px;
+    cursor: pointer;
+    @include transicao(0.18s);
+
+    &:hover {
+        background-color: var(--gs-perigo);
+        color: #ffffff;
+    }
+}
+
+.modal_report_overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(3px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    z-index: 120;
+
+    &.aberto {
+        display: flex;
+    }
+
+    .modal_report_box {
+        @include card-superficie;
+        width: 100%;
+        max-width: 480px;
+        padding: 22px;
+
+        .modal_report_header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+
+            h2 {
+                font-size: 1.1rem;
+                font-weight: 800;
+            }
+        }
+
+        .modal_review_preview {
+            padding: 10px 12px;
+            border-radius: var(--gs-raio);
+            background-color: var(--gs-bg-secundario);
+            border: 1px solid var(--gs-borda);
+            font-size: 0.84rem;
+            color: var(--gs-texto-suave);
+            margin-bottom: 14px;
+        }
+    }
+}

@@ -1,0 +1,46 @@
+@use 'mixins' as *;
+
+.botao {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 9px 16px;
+    border-radius: var(--gs-raio);
+    font-family: var(--gs-fonte);
+    font-size: 0.88rem;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: none;
+    white-space: nowrap;
+    @include transicao(0.2s);
+
+    &.botao_pequeno {
+        padding: 5px 9px;
+        font-size: 0.76rem;
+    }
+
+    &.botao_largo {
+        width: 100%;
+    }
+
+    &.botao_principal {
+        @include botao-variante(var(--gs-primaria), var(--gs-texto-botao-primario), var(--gs-primaria));
+    }
+
+    &.botao_secundario {
+        @include botao-variante(var(--gs-bg-secundario), var(--gs-texto), var(--gs-borda));
+    }
+
+    &.botao_sucesso {
+        @include botao-variante(var(--gs-sucesso), var(--gs-texto-sucesso), var(--gs-sucesso));
+    }
+
+    &.botao_perigo {
+        @include botao-variante(var(--gs-perigo), #ffffff, var(--gs-perigo));
+    }
+
+    &.botao_aviso {
+        @include botao-variante(var(--gs-aviso), #111827, var(--gs-aviso));
+    }
+}

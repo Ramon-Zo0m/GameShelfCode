@@ -1,0 +1,230 @@
+@use '../mixins' as *;
+
+.barra_topo_biblioteca {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-bottom: 18px;
+
+    h1 {
+        font-size: 1.55rem;
+        font-weight: 800;
+    }
+
+    .contador_resultados {
+        font-size: 0.9rem;
+        color: var(--gs-texto-suave);
+    }
+}
+
+.barra_filtros {
+    @include card-superficie;
+    padding: 16px;
+    margin-bottom: 24px;
+
+    .linha_pesquisa {
+        display: flex;
+        gap: 10px;
+        margin-bottom: 12px;
+
+        @include media-celular {
+            flex-direction: column;
+        }
+
+        .campo_busca {
+            flex: 1;
+        }
+    }
+
+    .linha_filtros {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr)) auto;
+        gap: 12px;
+        align-items: end;
+
+        @include media-tablet {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        @include media-celular {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    .filtro_item {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+
+        label {
+            font-size: 0.76rem;
+            font-weight: 700;
+            color: var(--gs-texto-suave);
+        }
+    }
+
+    input,
+    select {
+        width: 100%;
+        padding: 9px 12px;
+        border-radius: var(--gs-raio);
+        border: var(--gs-borda-largura) solid var(--gs-borda);
+        background-color: var(--gs-bg-secundario);
+        color: var(--gs-texto);
+        font-family: var(--gs-fonte);
+        font-size: 0.9rem;
+    }
+
+    .filtro_acoes {
+        display: flex;
+        gap: 8px;
+    }
+}
+
+.jogo_hero_card {
+    @include card-superficie;
+    overflow: hidden;
+    margin-bottom: 24px;
+
+    .jogo_hero_faixa {
+        position: relative;
+        height: 175px;
+        overflow: hidden;
+        border-bottom: var(--gs-borda-largura) solid var(--gs-borda);
+        background-color: var(--gs-bg-secundario);
+
+        @include media-celular {
+            height: 130px;
+        }
+
+        .jogo_hero_faixa_img {
+            position: absolute;
+            inset: 0;
+            background-size: cover;
+            background-position: center;
+            filter: blur(14px) brightness(0.62);
+            transform: scale(1.08);
+        }
+
+        .jogo_hero_faixa_gradiente {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(0, 0, 0, 0.15) 0%, rgba(0, 0, 0, 0.55) 100%);
+        }
+    }
+
+    .jogo_hero_corpo {
+        padding: 22px 26px 26px;
+        background-color: var(--gs-card);
+        display: grid;
+        grid-template-columns: 210px 1fr 270px;
+        gap: 26px;
+        align-items: start;
+
+        @include media-tablet {
+            grid-template-columns: 170px 1fr;
+        }
+
+        @include media-celular {
+            grid-template-columns: 1fr;
+            padding: 16px;
+        }
+    }
+
+    .jogo_poster_detalhe {
+        margin-top: -108px;
+        position: relative;
+        z-index: 2;
+        aspect-ratio: 2 / 3;
+        border-radius: var(--gs-raio);
+        overflow: hidden;
+        border: 2px solid var(--gs-borda);
+        box-shadow: var(--gs-sombra-card);
+        background-color: var(--gs-bg-secundario);
+
+        @include media-celular {
+            margin-top: -72px;
+            max-width: 170px;
+        }
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+    }
+
+    .jogo_meta_principal {
+        h1 {
+            font-size: 1.85rem;
+            font-weight: 800;
+            color: var(--gs-texto);
+            margin-bottom: 8px;
+        }
+
+        .jogo_sub_meta {
+            font-size: 0.92rem;
+            font-weight: 600;
+            color: var(--gs-texto-suave);
+            margin-bottom: 14px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .jogo_sinopse {
+            font-size: 0.96rem;
+            line-height: 1.65;
+            color: var(--gs-texto);
+            margin-bottom: 18px;
+        }
+
+        .jogo_ficha_tecnica {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+            gap: 10px;
+            padding: 13px 14px;
+            border-radius: var(--gs-raio);
+            background-color: var(--gs-bg-secundario);
+            border: var(--gs-borda-largura) solid var(--gs-borda);
+            color: var(--gs-texto);
+            font-size: 0.86rem;
+        }
+
+        .box_minha_review {
+            margin-top: 16px;
+            padding: 12px 14px;
+            border-left: 4px solid var(--gs-primaria);
+            background-color: var(--gs-bg-secundario);
+            border-radius: var(--gs-raio);
+
+            strong {
+                font-size: 0.78rem;
+                text-transform: uppercase;
+                letter-spacing: 0.06em;
+                color: var(--gs-texto-suave);
+            }
+
+            p {
+                margin-top: 4px;
+                color: var(--gs-texto);
+            }
+        }
+    }
+
+    .jogo_painel_lateral {
+        background-color: var(--gs-bg-secundario);
+        border: var(--gs-borda-largura) solid var(--gs-borda);
+        border-radius: var(--gs-raio-grande);
+        padding: 16px;
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+
+        @include media-tablet {
+            grid-column: 1 / -1;
+        }
+    }
+}

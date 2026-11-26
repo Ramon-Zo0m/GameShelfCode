@@ -1,0 +1,57 @@
+:root {
+    color-scheme: dark;
+    --gs-bg: #14181c;
+    --gs-bg-secundario: #1b2128;
+    --gs-bg-gradiente: linear-gradient(180deg, #1b222a 0%, #14181c 360px);
+    --gs-bg-size: auto;
+    --gs-card: #1c2229;
+    --gs-card-hover: #242c36;
+    --gs-borda: #2c3440;
+
+    --gs-primaria: #00e054;
+    --gs-primaria-hover: #00c449;
+    --gs-destaque: #40bcf4;
+    --gs-laranja: #ff8000;
+    --gs-estrela: #00e054;
+    --gs-texto-botao-primario: #08170e;
+    --gs-texto-sucesso: #08170e;
+
+    --gs-header-bg: #14181c;
+    --gs-header-texto: #ffffff;
+    --gs-header-suave: #99aabb;
+    --gs-header-borda: #2c3440;
+    --gs-header-logo-accent: #00e054;
+
+    --gs-texto: #eef3f8;
+    --gs-texto-suave: #99aabb;
+    --gs-texto-fraco: #667788;
+
+    --gs-sucesso: #00e054;
+    --gs-sucesso-bg: rgba(0, 224, 84, 0.14);
+    --gs-perigo: #ef4444;
+    --gs-perigo-bg: rgba(239, 68, 68, 0.14);
+    --gs-aviso: #ff8000;
+    --gs-info: #40bcf4;
+
+    --gs-status-quero-jogar: #ff8000;
+    --gs-texto-status-quero-jogar: #111827;
+    --gs-status-jogando: #40bcf4;
+    --gs-texto-status-jogando: #081726;
+    --gs-status-concluido: #00e054;
+    --gs-texto-status-concluido: #08170e;
+    --gs-status-abandonado: #ef4444;
+    --gs-texto-status-abandonado: #ffffff;
+
+    --gs-fonte: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    --gs-fonte-titulo: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+    --gs-raio: 6px;
+    --gs-raio-grande: 10px;
+    --gs-borda-largura: 1px;
+    --gs-sombra: 0 6px 20px rgba(0, 0, 0, 0.35);
+    --gs-sombra-card: 0 14px 32px rgba(0, 0, 0, 0.55);
+}
+
+$bp-tablet: 992px;
+$bp-celular: 768px;
+$bp-pequeno: 480px;

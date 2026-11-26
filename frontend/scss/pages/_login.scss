@@ -1,0 +1,60 @@
+@use '../mixins' as *;
+
+.auth_wrapper {
+    @include flex-centro;
+    min-height: calc(100vh - 190px);
+    padding: 20px 0;
+}
+
+.auth_card {
+    @include card-superficie;
+    width: 100%;
+    max-width: 440px;
+    padding: 30px;
+
+    @include media-celular {
+        padding: 22px 18px;
+    }
+
+    .auth_cabecalho {
+        text-align: center;
+        margin-bottom: 22px;
+
+        .logo_auth_card {
+            max-width: 210px;
+            width: 100%;
+            height: auto;
+            margin: 0 auto 14px;
+            background: transparent;
+            object-fit: contain;
+        }
+
+        h1 {
+            font-size: 1.55rem;
+            font-weight: 800;
+            margin-bottom: 6px;
+        }
+
+        p {
+            color: var(--gs-texto-suave);
+            font-size: 0.9rem;
+        }
+    }
+
+    .auth_rodape {
+        margin-top: 18px;
+        text-align: center;
+        font-size: 0.9rem;
+        color: var(--gs-texto-suave);
+    }
+
+    .dica_acesso {
+        margin-top: 18px;
+        padding: 12px;
+        border-radius: var(--gs-raio);
+        border: var(--gs-borda-largura) dashed var(--gs-borda);
+        background-color: var(--gs-bg-secundario);
+        font-size: 0.82rem;
+        color: var(--gs-texto-suave);
+    }
+}
